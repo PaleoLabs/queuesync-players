@@ -1,0 +1,11 @@
+Copyright © 2026 PaleoLabs. All rights reserved.
+
+The compiled player catalog (players/v1/catalog.json and its signature)
+is published so that copies of QueueSync can download it. You may
+download it and read it. You may not copy, redistribute or reuse it, in
+whole or in substantial part, in another product or catalog without the
+prior written permission of PaleoLabs.
+
+Contributions under contributions/ are different: each is dedicated to
+the public domain under CC0 1.0 (see CONTRIBUTING.md), and anyone may use
+them for any purpose.
