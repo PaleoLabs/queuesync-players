@@ -1,0 +1,1879 @@
+{
+  "catalogVersion" : 2,
+  "players" : [
+    {
+      "baseFeatures" : {
+        "albumCovers" : {
+          "fileName" : "cover.jpg",
+          "folderArtworkNames" : [
+            "cover.jpg",
+            "cover.jpeg",
+            "cover.png",
+            "cover.webp",
+            "folder.jpg",
+            "folder.jpeg",
+            "folder.png",
+            "folder.webp"
+          ],
+          "maximumPixels" : 1000
+        },
+        "music" : {
+          "folderName" : "Music",
+          "playableFormats" : [
+            "mp3",
+            "aac",
+            "alac",
+            "wav",
+            "aiff"
+          ]
+        },
+        "playlists" : {
+          "folderName" : "_explaylist_data",
+          "format" : {
+            "fileExtension" : "m3u",
+            "includesByteOrderMark" : false,
+            "includesExtendedInfo" : true,
+            "isVerifiedOnDevice" : true,
+            "lineEnding" : "\r\n",
+            "pathStyle" : {
+              "absoluteDevicePath" : {
+                "mountPoint" : "/mnt/mmc"
+              }
+            }
+          },
+          "loading" : "imported",
+          "maximumCount" : 100,
+          "maximumNameBytes" : 63
+        }
+      },
+      "connection" : "drive",
+      "firmwares" : [
+        {
+          "extensions" : [
+            "firmwareInstall"
+          ],
+          "featureFacts" : {
+            "albumCovers" : {
+              "checked" : "2026-12-02",
+              "kind" : "checkedOnDevice",
+              "note" : "after the library scan; slower than Q2 Pod"
+            },
+            "audiobooks" : {
+              "kind" : "documented",
+              "note" : "needs Q2 Pod"
+            },
+            "music" : {
+              "kind" : "checkedOnDevice"
+            },
+            "photos" : {
+              "kind" : "documented",
+              "note" : "needs Q2 Pod"
+            },
+            "playlists" : {
+              "checked" : "2026-12-02",
+              "kind" : "checkedOnDevice",
+              "note" : "same folder and format as Q2 Pod"
+            },
+            "podcasts" : {
+              "kind" : "documented",
+              "note" : "needs Q2 Pod"
+            }
+          },
+          "features" : {
+            "playlists" : {
+              "folderName" : "_explaylist_data",
+              "format" : {
+                "fileExtension" : "m3u",
+                "includesByteOrderMark" : false,
+                "includesExtendedInfo" : true,
+                "isVerifiedOnDevice" : true,
+                "lineEnding" : "\r\n",
+                "pathStyle" : {
+                  "absoluteDevicePath" : {
+                    "mountPoint" : "/mnt/mmc"
+                  }
+                }
+              },
+              "loading" : "imported",
+              "maximumCount" : 100,
+              "maximumNameBytes" : 63
+            }
+          },
+          "firmwareSource" : {
+            "downloadPage" : "https://en.shanling.com/download/150",
+            "image" : {
+              "fileName" : "update.tar",
+              "infoEntry" : "firmware_v20.info",
+              "maxSize" : 500000000,
+              "minSize" : 10000000,
+              "model" : "Shanling Q2",
+              "versionStyle" : "dotted"
+            },
+            "isStock" : true,
+            "summary" : "Shanling's own firmware. Use it to go back to stock. QueueSync keeps a copy of the latest stock firmware you've used on your Mac, so you can always go back.",
+            "versionPrefix" : "V"
+          },
+          "id" : "stock",
+          "instructions" : {
+            "coverRefresh" : [
+
+            ],
+            "coversNote" : "On Shanling's firmware, covers show in Now Playing and Album Wall after you update the library on the Q2.",
+            "firmwareUpdateMenuPath" : "System Setting → System Update → TF card update",
+            "libraryScan" : "On the Q2, choose Local Songs → Update Library → Scan music now.",
+            "missingKindReasons" : {
+              "audiobooks" : "Stock firmware treats audiobooks as songs and doesn't remember your place, so QueueSync only syncs audiobooks to a Q2 running Q2 Pod.",
+              "photos" : "Shanling's firmware has no photo viewer, so QueueSync only syncs photos to a Q2 running Q2 Pod.",
+              "podcasts" : "Stock firmware treats podcast episodes as songs and doesn't remember your place, so QueueSync only syncs podcasts to a Q2 running Q2 Pod."
+            },
+            "playlistImport" : "To bring in playlists, open Playlists and choose Import.",
+            "versionLocation" : "On the Q2, open System Setting → About."
+          },
+          "name" : "Shanling (stock)",
+          "reservedItems" : {
+            "appOwnedHiddenNames" : [
+              ".q2sync"
+            ],
+            "reservedAnywhereNames" : [
+              "database.ignore",
+              "database.unignore"
+            ],
+            "reservedNameFragments" : [
+              "librespot"
+            ],
+            "reservedRootNames" : [
+              "Audiobooks",
+              "Books",
+              "EQ",
+              "Photos",
+              "Podcasts",
+              "Q2Pod",
+              "Radio",
+              "Videos",
+              "battery-log.txt",
+              "lockscreenimage",
+              "recovery-update",
+              "update.tar",
+              "update.tar.part"
+            ]
+          }
+        },
+        {
+          "extensions" : [
+            "coverFlowRefresh",
+            "firmwareInstall",
+            "firmwareUpdateCheck",
+            "podDataBackup"
+          ],
+          "featureFacts" : {
+            "albumCovers" : {
+              "kind" : "checkedOnDevice",
+              "note" : "Cover Flow and Library; book and show covers not yet checked"
+            },
+            "audiobooks" : {
+              "kind" : "checkedOnDevice",
+              "note" : "with chapters and your place"
+            },
+            "music" : {
+              "kind" : "checkedOnDevice"
+            },
+            "photos" : {
+              "kind" : "checkedOnDevice",
+              "note" : "Library › Photos"
+            },
+            "playlists" : {
+              "checked" : "2026-11-21",
+              "kind" : "checkedOnDevice",
+              "note" : "confirmed on Q2 Pod 1.8.9"
+            },
+            "podcasts" : {
+              "kind" : "checkedOnDevice",
+              "note" : "with your place"
+            }
+          },
+          "features" : {
+            "audiobooks" : {
+              "folderName" : "Audiobooks",
+              "longFileWarningSeconds" : 86400,
+              "maximumFileBytes" : 2147483648
+            },
+            "photos" : {
+              "folderName" : "Photos",
+              "maximumAlbums" : 200,
+              "maximumPerAlbum" : 500,
+              "outputSize" : {
+                "height" : 580,
+                "width" : 750
+              },
+              "screenSize" : {
+                "height" : 290,
+                "width" : 375
+              }
+            },
+            "podcasts" : {
+              "allowsVideo" : false,
+              "folderName" : "Podcasts"
+            }
+          },
+          "firmwareSource" : {
+            "downloadPage" : "https://github.com/DiamondBond/q2-pod/releases/latest",
+            "image" : {
+              "fileName" : "update.tar",
+              "infoEntry" : "firmware_v20.info",
+              "maxSize" : 500000000,
+              "minSize" : 10000000,
+              "model" : "Shanling Q2",
+              "versionStyle" : "compact"
+            },
+            "recoveryHelp" : "https://github.com/DiamondBond/q2-pod#restoring-stock-firmware",
+            "summary" : "DiamondBond's custom firmware: an iPod-style interface, Cover Flow, Rockbox and more. From GitHub; the download must match GitHub's checksum.",
+            "updateCheck" : {
+              "asset" : "update.tar",
+              "kind" : "githubRelease",
+              "repo" : "DiamondBond/q2-pod"
+            }
+          },
+          "howToGetURL" : "https://emediadesigns.com",
+          "id" : "q2pod",
+          "instructions" : {
+            "coverRefresh" : [
+              "To show the new album covers, choose System settings → Display → Coverflow → Refresh Coverflow (it also redoes the album covers in Library).",
+              "Open Cover Flow: the covers rebuild then."
+            ],
+            "firmwareUpdateMenuPath" : "System settings → System Update → TF card update",
+            "libraryScan" : "On the Q2, choose Library → Update Library → Scan music now.",
+            "playlistImport" : "To bring in playlists, choose Library → Playlists → Import.",
+            "versionLocation" : "On the Q2, open System settings → About and look for “CFW. Version”."
+          },
+          "name" : "Q2 Pod",
+          "reservedItems" : {
+            "appOwnedHiddenNames" : [
+              ".q2sync"
+            ],
+            "reservedAnywhereNames" : [
+              "database.ignore",
+              "database.unignore"
+            ],
+            "reservedNameFragments" : [
+              "librespot"
+            ],
+            "reservedRootNames" : [
+              "Audiobooks",
+              "Books",
+              "EQ",
+              "Photos",
+              "Podcasts",
+              "Q2Pod",
+              "Radio",
+              "Videos",
+              "battery-log.txt",
+              "lockscreenimage",
+              "recovery-update",
+              "update.tar",
+              "update.tar.part"
+            ]
+          }
+        }
+      ],
+      "id" : "shanling.q2",
+      "identity" : {
+        "fullName" : "Shanling Q2",
+        "maker" : "Shanling",
+        "shortName" : "Q2",
+        "symbolName" : "ipod"
+      },
+      "origin" : "builtIn",
+      "recognition" : {
+        "cardReaderNote" : "You can also put the Q2's microSD card in a card reader. Only take the card out while the Q2 is fully shut down.",
+        "connectSteps" : [
+          "Turn on your Q2.",
+          "Swipe down from the top of its screen to open the quick-access menu.",
+          "Set the USB switch to USB Storage (not USB Audio or USB DAC).",
+          "Connect the Q2 to your Mac with its USB-C cable."
+        ],
+        "firmwareHint" : "Not sure? Q2 Pod looks like an iPod; stock is Shanling’s own look.",
+        "usbSignatures" : [
+          {
+            "allOf" : [
+              {
+                "usbManufacturer" : {
+                  "_0" : "ingenic"
+                }
+              }
+            ],
+            "anyOf" : [
+              {
+                "usbIDs" : {
+                  "product" : 42149,
+                  "vendor" : 1317
+                }
+              },
+              {
+                "disk" : {
+                  "model" : "File-Stor Gadget",
+                  "vendor" : "Linux"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "schemaVersion" : 1,
+      "sources" : [
+        {
+          "checked" : "2026-11-15",
+          "kind" : "documented",
+          "summary" : "Shanling Q2 Quick Start Guide v1.0 (stock firmware)"
+        },
+        {
+          "checked" : "2026-11-15",
+          "kind" : "documented",
+          "summary" : "Q2 Pod README, internals, discovery notes and User Guide 1.8.5"
+        },
+        {
+          "checked" : "2026-11-21",
+          "kind" : "checkedOnDevice",
+          "summary" : "USB identity of a Q2 on stock V1.36"
+        },
+        {
+          "checked" : "2026-11-21",
+          "kind" : "checkedOnDevice",
+          "summary" : "Playlist import on Q2 Pod 1.8.9"
+        },
+        {
+          "checked" : "2026-12-02",
+          "kind" : "checkedOnDevice",
+          "summary" : "Songs, playlists, covers, USB and firmware install on stock firmware"
+        }
+      ],
+      "storage" : {
+        "cardOnlyMusicScope" : "wholeCard",
+        "fileSystems" : [
+          "exfat",
+          "fat"
+        ],
+        "mountPath" : "/mnt/mmc",
+        "nameRules" : {
+          "caseSensitive" : false,
+          "maximumBytes" : 100
+        },
+        "partitionScheme" : "mbr",
+        "partitionTableHiddenOverUSB" : true,
+        "reservedFreeBytes" : 200000000,
+        "stateFolderName" : ".q2sync"
+      }
+    },
+    {
+      "baseFeatures" : {
+        "albumCovers" : {
+          "fileName" : "cover.jpg",
+          "folderArtworkNames" : [
+            "cover.jpg",
+            "cover.jpeg",
+            "cover.png",
+            "cover.bmp",
+            "folder.jpg",
+            "folder.jpeg",
+            "folder.png",
+            "folder.bmp",
+            "front.jpg",
+            "front.jpeg",
+            "front.png",
+            "front.bmp"
+          ],
+          "maximumPixels" : 500
+        },
+        "music" : {
+          "folderName" : "Music",
+          "playableFormats" : [
+            "mp3",
+            "aac",
+            "alac",
+            "wav",
+            "aiff"
+          ]
+        },
+        "playlists" : {
+          "folderName" : "playlist_data",
+          "format" : {
+            "fileExtension" : "m3u",
+            "includesByteOrderMark" : true,
+            "includesExtendedInfo" : true,
+            "isVerifiedOnDevice" : true,
+            "lineEnding" : "\r\n",
+            "pathStyle" : {
+              "relative" : {
+
+              }
+            }
+          },
+          "loading" : "imported",
+          "maximumCount" : 1000,
+          "maximumNameBytes" : 100
+        }
+      },
+      "connection" : "drive",
+      "firmwares" : [
+        {
+          "extensions" : [
+
+          ],
+          "featureFacts" : {
+            "albumCovers" : {
+              "kind" : "documented",
+              "note" : "HiBy’s guide"
+            },
+            "audiobooks" : {
+              "kind" : "documented",
+              "note" : "needs Sonix"
+            },
+            "music" : {
+              "kind" : "documented",
+              "note" : "HiBy’s spec; not yet checked on stock"
+            },
+            "photos" : {
+              "kind" : "documented",
+              "note" : "no photo viewer"
+            },
+            "playlists" : {
+              "kind" : "documented",
+              "note" : "HiBy’s format; not yet checked on stock"
+            },
+            "podcasts" : {
+              "kind" : "documented",
+              "note" : "needs Sonix"
+            }
+          },
+          "features" : {
+            "playlists" : {
+              "folderName" : "playlist_data",
+              "format" : {
+                "fileExtension" : "m3u",
+                "includesByteOrderMark" : true,
+                "includesExtendedInfo" : true,
+                "isVerifiedOnDevice" : false,
+                "lineEnding" : "\r\n",
+                "pathStyle" : {
+                  "relative" : {
+
+                  }
+                }
+              },
+              "loading" : "direct",
+              "maximumCount" : 1000,
+              "maximumNameBytes" : 100
+            }
+          },
+          "id" : "stock",
+          "instructions" : {
+            "coverRefresh" : [
+
+            ],
+            "coversNote" : "On HiBy’s firmware, covers show after the R1 updates its library.",
+            "libraryScan" : "On the R1, the library updates by itself once it's unplugged. If new music doesn't appear, open Music, tap the gear icon and choose Update database.",
+            "missingKindReasons" : {
+              "audiobooks" : "HiBy’s firmware plays audiobooks as songs and doesn’t remember your place, so QueueSync only syncs audiobooks to an R1 running Sonix.",
+              "podcasts" : "HiBy’s firmware plays podcast episodes as songs and doesn’t remember your place, so QueueSync only syncs podcasts to an R1 running Sonix."
+            },
+            "versionLocation" : "On the R1, open System → About."
+          },
+          "name" : "HiBy (stock)",
+          "reservedItems" : {
+            "appOwnedHiddenNames" : [
+              ".queuesync"
+            ],
+            "reservedAnywhereNames" : [
+
+            ],
+            "reservedNameFragments" : [
+              ".opml"
+            ],
+            "reservedRootNames" : [
+              "Audiobooks",
+              "Bootlogo",
+              "Ebook",
+              "Games",
+              "PEQ",
+              "Playlist",
+              "Podcast",
+              "Screensaver",
+              "batlog.txt",
+              "r1.upt",
+              "radio.txt",
+              "screensavers",
+              "sonix_player"
+            ]
+          }
+        },
+        {
+          "extensions" : [
+
+          ],
+          "featureFacts" : {
+            "albumCovers" : {
+              "checked" : "2026-12-01",
+              "kind" : "checkedOnDevice",
+              "note" : "album list and Now Playing"
+            },
+            "audiobooks" : {
+              "checked" : "2026-12-01",
+              "kind" : "checkedOnDevice",
+              "note" : "with your place"
+            },
+            "music" : {
+              "checked" : "2026-12-01",
+              "kind" : "checkedOnDevice",
+              "note" : "including ALAC and AAC"
+            },
+            "photos" : {
+              "kind" : "documented",
+              "note" : "no photo library"
+            },
+            "playlists" : {
+              "checked" : "2026-12-01",
+              "kind" : "checkedOnDevice",
+              "note" : "imported; confirmed on Sonix 1.3.3"
+            },
+            "podcasts" : {
+              "checked" : "2026-12-01",
+              "kind" : "checkedOnDevice",
+              "note" : "Streaming › Podcasts, with your place"
+            }
+          },
+          "features" : {
+            "audiobooks" : {
+              "folderName" : "Audiobooks"
+            },
+            "podcasts" : {
+              "allowsVideo" : false,
+              "folderName" : "Podcast"
+            }
+          },
+          "id" : "sonix",
+          "instructions" : {
+            "coverRefresh" : [
+
+            ],
+            "coversNote" : "On Sonix, covers show in the album list and Now Playing.",
+            "libraryScan" : "Restart the R1: until it restarts, it can keep showing what was on the card before the sync. It then checks the card in the background, with an icon beside the volume in the status bar, which can take a few minutes. If your changes still don't show, open Music, tap the gear icon and choose Scan options → Scan music library.",
+            "playlistImport" : "To bring in playlists, open Music → Playlists and tap the Import button at the top right. Tick the playlists marked ⚠ (they start unticked), tap Import, then Overwrite.",
+            "versionLocation" : "On the R1, open Settings → About."
+          },
+          "name" : "Sonix",
+          "reservedItems" : {
+            "appOwnedHiddenNames" : [
+              ".queuesync"
+            ],
+            "reservedAnywhereNames" : [
+
+            ],
+            "reservedNameFragments" : [
+              ".opml"
+            ],
+            "reservedRootNames" : [
+              "Audiobooks",
+              "Bootlogo",
+              "Ebook",
+              "Games",
+              "PEQ",
+              "Playlist",
+              "Podcast",
+              "Screensaver",
+              "batlog.txt",
+              "r1.upt",
+              "radio.txt",
+              "screensavers",
+              "sonix_player"
+            ]
+          }
+        }
+      ],
+      "id" : "hiby.r1",
+      "identity" : {
+        "fullName" : "HiBy R1",
+        "maker" : "HiBy",
+        "shortName" : "R1",
+        "symbolName" : "ipodtouch"
+      },
+      "origin" : "builtIn",
+      "recognition" : {
+        "cardReaderNote" : "You can also put the R1’s microSD card in a card reader, which is faster. Only take the card out while the R1 is turned off.",
+        "connectSteps" : [
+          "Turn on your R1.",
+          "On HiBy’s firmware, choose System → USB working mode → Device. Your Mac can only use the R1 on HiBy firmware 1.2 or later.",
+          "Connect the R1 to your Mac with its USB-C cable.",
+          "If your Mac doesn’t see the R1, restart the R1 and connect it again."
+        ],
+        "firmwareHint" : "Not sure? HiBy’s firmware is the one the R1 came with; Sonix has its own look.",
+        "usbSignatures" : [
+          {
+            "allOf" : [
+              {
+                "usbIDs" : {
+                  "product" : 257,
+                  "vendor" : 12987
+                }
+              },
+              {
+                "usbProduct" : {
+                  "_0" : "R1"
+                }
+              }
+            ],
+            "anyOf" : [
+
+            ]
+          }
+        ]
+      },
+      "schemaVersion" : 1,
+      "sources" : [
+        {
+          "checked" : "2026-12-01",
+          "kind" : "documented",
+          "summary" : "HiBy R1 user manual, spec, firmware notes, X1600 FAQ and mass storage guide"
+        },
+        {
+          "checked" : "2026-12-01",
+          "kind" : "documented",
+          "summary" : "Sonix Player README, FEATURES.md and source"
+        },
+        {
+          "checked" : "2026-12-01",
+          "kind" : "checkedOnDevice",
+          "summary" : "R1 on Sonix 1.3.3: USB identity, playlists, covers, audiobooks and podcasts"
+        }
+      ],
+      "storage" : {
+        "cardOnlyMusicScope" : "musicFolder",
+        "fileSystems" : [
+          "exfat",
+          "fat"
+        ],
+        "mountPath" : "/mnt/sd_0",
+        "nameRules" : {
+          "caseSensitive" : false,
+          "maximumBytes" : 100
+        },
+        "partitionTableHiddenOverUSB" : true,
+        "reservedFreeBytes" : 200000000,
+        "stateFolderName" : ".queuesync"
+      }
+    },
+    {
+      "baseFeatures" : {
+        "music" : {
+          "folderName" : "Music",
+          "playableFormats" : [
+            "mp3",
+            "aac",
+            "alac",
+            "wav",
+            "aiff"
+          ]
+        },
+        "playlists" : {
+          "folderName" : "Playlists",
+          "format" : {
+            "fileExtension" : "m3u8",
+            "includesByteOrderMark" : false,
+            "includesExtendedInfo" : true,
+            "isVerifiedOnDevice" : false,
+            "lineEnding" : "\n",
+            "pathStyle" : {
+              "relative" : {
+
+              }
+            }
+          },
+          "loading" : "direct",
+          "maximumCount" : 1000,
+          "maximumNameBytes" : 100
+        }
+      },
+      "connection" : "drive",
+      "firmwares" : [
+        {
+          "extensions" : [
+
+          ],
+          "featureFacts" : {
+            "albumCovers" : {
+              "kind" : "documented",
+              "note" : "no album art on its screen"
+            },
+            "audiobooks" : {
+              "kind" : "documented",
+              "note" : "turn on Automatic Resume"
+            },
+            "music" : {
+              "kind" : "documented",
+              "note" : "Rockbox’s codecs; not yet checked on a device"
+            },
+            "photos" : {
+              "kind" : "documented",
+              "note" : "no photo library"
+            },
+            "playlists" : {
+              "kind" : "documented",
+              "note" : "relative .m3u8 from Rockbox’s source"
+            },
+            "podcasts" : {
+              "kind" : "documented",
+              "note" : "turn on Automatic Resume"
+            }
+          },
+          "features" : {
+            "audiobooks" : {
+              "folderName" : "Audiobooks"
+            },
+            "podcasts" : {
+              "allowsVideo" : false,
+              "folderName" : "Podcasts"
+            }
+          },
+          "id" : "rockbox",
+          "instructions" : {
+            "coverRefresh" : [
+
+            ],
+            "libraryScan" : "On the Clip+, new music shows in Files straight away. To see it in Database, choose Settings → General Settings → Database → Update Now (or turn on Auto Update there). The first time, choose Initialize Now instead.",
+            "versionLocation" : "On the Clip+, choose System → Rockbox Info."
+          },
+          "name" : "Rockbox",
+          "reservedItems" : {
+            "appOwnedHiddenNames" : [
+              ".queuesync"
+            ],
+            "reservedAnywhereNames" : [
+
+            ],
+            "reservedNameFragments" : [
+
+            ],
+            "reservedRootNames" : [
+              "Recordings"
+            ]
+          }
+        }
+      ],
+      "id" : "sandisk.clip-plus",
+      "identity" : {
+        "fullName" : "SanDisk Sansa Clip+",
+        "maker" : "SanDisk",
+        "shortName" : "Clip+",
+        "symbolName" : "ipodshuffle.gen4"
+      },
+      "origin" : "builtIn",
+      "recognition" : {
+        "cardReaderNote" : "You can also put the Clip+’s microSD card in a card reader. Only take the card out while the Clip+ is turned off.",
+        "connectSteps" : [
+          "Turn on your Clip+ (running Rockbox).",
+          "Connect it to your Mac with its USB cable. Rockbox shows a USB screen.",
+          "Your Mac shows two disks: the Clip+’s built-in memory and its microSD card (if one is in)."
+        ],
+        "usbSignatures" : [
+          {
+            "allOf" : [
+              {
+                "usbIDs" : {
+                  "product" : 29905,
+                  "vendor" : 1921
+                }
+              },
+              {
+                "usbManufacturer" : {
+                  "_0" : "Rockbox.org"
+                }
+              }
+            ],
+            "anyOf" : [
+
+            ]
+          }
+        ]
+      },
+      "schemaVersion" : 1,
+      "sources" : [
+        {
+          "checked" : "2026-12-01",
+          "kind" : "documented",
+          "summary" : "Rockbox source: player config, USB storage, volumes, playlists, album art, codecs, menus"
+        },
+        {
+          "checked" : "2026-12-01",
+          "kind" : "documented",
+          "summary" : "Rockbox manual source: database and Automatic Resume"
+        }
+      ],
+      "storage" : {
+        "cardOnlyMusicScope" : "wholeCard",
+        "drives" : [
+          {
+            "id" : "internal",
+            "mountPath" : "/",
+            "name" : "Built-in",
+            "recognition" : {
+              "diskModels" : [
+                "Internal Storage"
+              ],
+              "maximumBytes" : 9000000000
+            },
+            "role" : "builtIn"
+          },
+          {
+            "id" : "card",
+            "mountPath" : "/<microSD1>",
+            "name" : "Card",
+            "recognition" : {
+              "diskModels" : [
+                "SD Card Slot"
+              ]
+            },
+            "role" : "card"
+          }
+        ],
+        "fileSystems" : [
+          "fat"
+        ],
+        "mountPath" : "/",
+        "nameRules" : {
+          "caseSensitive" : false,
+          "maximumBytes" : 100
+        },
+        "partitionScheme" : "mbr",
+        "partitionTableHiddenOverUSB" : false,
+        "reservedFreeBytes" : 50000000,
+        "stateFolderName" : ".queuesync"
+      }
+    },
+    {
+      "baseFeatures" : {
+        "albumCovers" : {
+          "fileName" : "cover.jpg",
+          "folderArtworkNames" : [
+            "cover.jpg",
+            "cover.jpeg",
+            "cover.bmp",
+            "folder.jpg"
+          ],
+          "maximumPixels" : 200
+        },
+        "music" : {
+          "folderName" : "Music",
+          "playableFormats" : [
+            "mp3",
+            "aac",
+            "alac",
+            "wav",
+            "aiff"
+          ]
+        },
+        "playlists" : {
+          "folderName" : "Playlists",
+          "format" : {
+            "fileExtension" : "m3u8",
+            "includesByteOrderMark" : false,
+            "includesExtendedInfo" : true,
+            "isVerifiedOnDevice" : false,
+            "lineEnding" : "\n",
+            "pathStyle" : {
+              "relative" : {
+
+              }
+            }
+          },
+          "loading" : "direct",
+          "maximumCount" : 1000,
+          "maximumNameBytes" : 100
+        }
+      },
+      "connection" : "drive",
+      "firmwares" : [
+        {
+          "extensions" : [
+
+          ],
+          "featureFacts" : {
+            "albumCovers" : {
+              "kind" : "documented",
+              "note" : "Now Playing, when the theme shows it"
+            },
+            "audiobooks" : {
+              "kind" : "documented",
+              "note" : "turn on Automatic Resume"
+            },
+            "music" : {
+              "kind" : "documented",
+              "note" : "Rockbox’s codecs; not yet checked on a device"
+            },
+            "photos" : {
+              "kind" : "documented",
+              "note" : "no photo library"
+            },
+            "playlists" : {
+              "kind" : "documented",
+              "note" : "relative .m3u8 from Rockbox’s source"
+            },
+            "podcasts" : {
+              "kind" : "documented",
+              "note" : "turn on Automatic Resume"
+            }
+          },
+          "features" : {
+            "audiobooks" : {
+              "folderName" : "Audiobooks"
+            },
+            "podcasts" : {
+              "allowsVideo" : false,
+              "folderName" : "Podcasts"
+            }
+          },
+          "id" : "rockbox",
+          "instructions" : {
+            "coverRefresh" : [
+
+            ],
+            "coversNote" : "On Rockbox, covers show in Now Playing when the theme shows album art.",
+            "libraryScan" : "On the Clip Zip, new music shows in Files straight away. To see it in Database, choose Settings → General Settings → Database → Update Now (or turn on Auto Update there). The first time, choose Initialize Now instead.",
+            "versionLocation" : "On the Clip Zip, choose System → Rockbox Info."
+          },
+          "name" : "Rockbox",
+          "reservedItems" : {
+            "appOwnedHiddenNames" : [
+              ".queuesync"
+            ],
+            "reservedAnywhereNames" : [
+
+            ],
+            "reservedNameFragments" : [
+
+            ],
+            "reservedRootNames" : [
+              "Recordings"
+            ]
+          }
+        }
+      ],
+      "id" : "sandisk.clip-zip",
+      "identity" : {
+        "fullName" : "SanDisk Sansa Clip Zip",
+        "maker" : "SanDisk",
+        "shortName" : "Clip Zip",
+        "symbolName" : "ipodshuffle.gen4"
+      },
+      "origin" : "builtIn",
+      "recognition" : {
+        "cardReaderNote" : "You can also put the Clip Zip’s microSD card in a card reader. Only take the card out while the Clip Zip is turned off.",
+        "connectSteps" : [
+          "Turn on your Clip Zip (running Rockbox).",
+          "Connect it to your Mac with its USB cable. Rockbox shows a USB screen.",
+          "Your Mac shows two disks: the Clip Zip’s built-in memory and its microSD card (if one is in)."
+        ],
+        "usbSignatures" : [
+          {
+            "allOf" : [
+              {
+                "usbIDs" : {
+                  "product" : 29925,
+                  "vendor" : 1921
+                }
+              },
+              {
+                "usbManufacturer" : {
+                  "_0" : "Rockbox.org"
+                }
+              }
+            ],
+            "anyOf" : [
+
+            ]
+          }
+        ]
+      },
+      "schemaVersion" : 1,
+      "sources" : [
+        {
+          "checked" : "2026-12-01",
+          "kind" : "documented",
+          "summary" : "Rockbox source: player config, USB storage, volumes, playlists, album art, codecs, menus"
+        },
+        {
+          "checked" : "2026-12-01",
+          "kind" : "documented",
+          "summary" : "Rockbox manual source: database and Automatic Resume"
+        }
+      ],
+      "storage" : {
+        "cardOnlyMusicScope" : "wholeCard",
+        "drives" : [
+          {
+            "id" : "internal",
+            "mountPath" : "/",
+            "name" : "Built-in",
+            "recognition" : {
+              "diskModels" : [
+                "Internal Storage"
+              ],
+              "maximumBytes" : 9000000000
+            },
+            "role" : "builtIn"
+          },
+          {
+            "id" : "card",
+            "mountPath" : "/<microSD1>",
+            "name" : "Card",
+            "recognition" : {
+              "diskModels" : [
+                "SD Card Slot"
+              ]
+            },
+            "role" : "card"
+          }
+        ],
+        "fileSystems" : [
+          "fat"
+        ],
+        "mountPath" : "/",
+        "nameRules" : {
+          "caseSensitive" : false,
+          "maximumBytes" : 100
+        },
+        "partitionScheme" : "mbr",
+        "partitionTableHiddenOverUSB" : false,
+        "reservedFreeBytes" : 50000000,
+        "stateFolderName" : ".queuesync"
+      }
+    },
+    {
+      "baseFeatures" : {
+        "albumCovers" : {
+          "fileName" : "cover.jpg",
+          "folderArtworkNames" : [
+            "cover.jpg",
+            "cover.jpeg",
+            "cover.bmp",
+            "folder.jpg"
+          ],
+          "maximumPixels" : 240
+        },
+        "music" : {
+          "folderName" : "Music",
+          "playableFormats" : [
+            "mp3",
+            "aac",
+            "alac",
+            "wav",
+            "aiff"
+          ]
+        },
+        "playlists" : {
+          "folderName" : "Playlists",
+          "format" : {
+            "fileExtension" : "m3u8",
+            "includesByteOrderMark" : false,
+            "includesExtendedInfo" : true,
+            "isVerifiedOnDevice" : true,
+            "lineEnding" : "\n",
+            "pathStyle" : {
+              "relative" : {
+
+              }
+            }
+          },
+          "loading" : "direct",
+          "maximumCount" : 1000,
+          "maximumNameBytes" : 100
+        }
+      },
+      "connection" : "drive",
+      "firmwares" : [
+        {
+          "extensions" : [
+
+          ],
+          "featureFacts" : {
+            "albumCovers" : {
+              "kind" : "checkedOnDevice",
+              "note" : "Now Playing, on the standard theme"
+            },
+            "audiobooks" : {
+              "kind" : "checkedOnDevice",
+              "note" : "with your place; turn on Automatic Resume"
+            },
+            "music" : {
+              "kind" : "checkedOnDevice",
+              "note" : "in Files and Database"
+            },
+            "photos" : {
+              "kind" : "documented",
+              "note" : "no photo library"
+            },
+            "playlists" : {
+              "kind" : "checkedOnDevice",
+              "note" : "relative .m3u8 in Playlists"
+            },
+            "podcasts" : {
+              "kind" : "checkedOnDevice",
+              "note" : "turn on Automatic Resume"
+            }
+          },
+          "features" : {
+            "audiobooks" : {
+              "folderName" : "Audiobooks"
+            },
+            "podcasts" : {
+              "allowsVideo" : false,
+              "folderName" : "Podcasts"
+            }
+          },
+          "id" : "rockbox",
+          "instructions" : {
+            "coverRefresh" : [
+
+            ],
+            "coversNote" : "On Rockbox, covers show in Now Playing when the theme shows album art.",
+            "libraryScan" : "On the iPod, new music shows in Files straight away. To see it in Database, choose Settings → General Settings → Database → Update Now (or turn on Auto Update there). The first time, choose Initialize Now instead.",
+            "versionLocation" : "On the iPod, choose System → Rockbox Info."
+          },
+          "name" : "Rockbox",
+          "reservedItems" : {
+            "appOwnedHiddenNames" : [
+              ".queuesync"
+            ],
+            "reservedAnywhereNames" : [
+
+            ],
+            "reservedNameFragments" : [
+
+            ],
+            "reservedRootNames" : [
+              "Recordings",
+              "iPod_Control"
+            ]
+          }
+        }
+      ],
+      "id" : "apple.ipod-video",
+      "identity" : {
+        "fullName" : "iPod (5th generation)",
+        "maker" : "Apple",
+        "shortName" : "iPod",
+        "symbolName" : "ipod"
+      },
+      "origin" : "builtIn",
+      "recognition" : {
+        "connectSteps" : [
+          "Turn on your iPod (running Rockbox).",
+          "Connect it to your Mac with its USB cable. Rockbox shows a USB screen.",
+          "Your Mac shows the iPod as one disk."
+        ],
+        "usbSignatures" : [
+          {
+            "allOf" : [
+              {
+                "usbIDs" : {
+                  "product" : 4617,
+                  "vendor" : 1452
+                }
+              },
+              {
+                "usbManufacturer" : {
+                  "_0" : "Rockbox.org"
+                }
+              }
+            ],
+            "anyOf" : [
+
+            ]
+          }
+        ]
+      },
+      "schemaVersion" : 1,
+      "sources" : [
+        {
+          "checked" : "2026-12-02",
+          "kind" : "documented",
+          "summary" : "Rockbox source: iPod Video config, USB storage, disk and sector handling, default theme"
+        },
+        {
+          "checked" : "2026-12-01",
+          "kind" : "documented",
+          "summary" : "Rockbox manual source: database and Automatic Resume"
+        },
+        {
+          "checked" : "2026-12-04",
+          "kind" : "checkedOnDevice",
+          "summary" : "iPod 5.5G (30 GB) on Rockbox: USB identity, disk, music, Database, playlists, covers, audiobooks, podcasts, disk mode"
+        }
+      ],
+      "storage" : {
+        "cardOnlyMusicScope" : "wholeCard",
+        "drives" : [
+          {
+            "id" : "disk",
+            "name" : "Disk",
+            "role" : "disk",
+            "word" : "iPod"
+          }
+        ],
+        "fileSystems" : [
+          "fat"
+        ],
+        "keepsFirmwarePartition" : true,
+        "mountPath" : "/",
+        "nameRules" : {
+          "caseSensitive" : false,
+          "maximumBytes" : 100
+        },
+        "partitionScheme" : "mbr",
+        "partitionTableHiddenOverUSB" : false,
+        "reservedFreeBytes" : 50000000,
+        "stateFolderName" : ".queuesync"
+      }
+    },
+    {
+      "baseFeatures" : {
+        "albumCovers" : {
+          "fileName" : "cover.jpg",
+          "folderArtworkNames" : [
+            "cover.jpg",
+            "cover.jpeg",
+            "cover.bmp",
+            "folder.jpg"
+          ],
+          "maximumPixels" : 240
+        },
+        "music" : {
+          "folderName" : "Music",
+          "playableFormats" : [
+            "mp3",
+            "aac",
+            "alac",
+            "wav",
+            "aiff"
+          ]
+        },
+        "playlists" : {
+          "folderName" : "Playlists",
+          "format" : {
+            "fileExtension" : "m3u8",
+            "includesByteOrderMark" : false,
+            "includesExtendedInfo" : true,
+            "isVerifiedOnDevice" : false,
+            "lineEnding" : "\n",
+            "pathStyle" : {
+              "relative" : {
+
+              }
+            }
+          },
+          "loading" : "direct",
+          "maximumCount" : 1000,
+          "maximumNameBytes" : 100
+        }
+      },
+      "connection" : "drive",
+      "firmwares" : [
+        {
+          "extensions" : [
+
+          ],
+          "featureFacts" : {
+            "albumCovers" : {
+              "kind" : "documented",
+              "note" : "Now Playing, when the theme shows it"
+            },
+            "audiobooks" : {
+              "kind" : "documented",
+              "note" : "turn on Automatic Resume"
+            },
+            "music" : {
+              "kind" : "documented",
+              "note" : "Rockbox’s codecs; not yet checked on a device"
+            },
+            "photos" : {
+              "kind" : "documented",
+              "note" : "no photo library"
+            },
+            "playlists" : {
+              "kind" : "documented",
+              "note" : "relative .m3u8 from Rockbox’s source"
+            },
+            "podcasts" : {
+              "kind" : "documented",
+              "note" : "turn on Automatic Resume"
+            }
+          },
+          "features" : {
+            "audiobooks" : {
+              "folderName" : "Audiobooks"
+            },
+            "podcasts" : {
+              "allowsVideo" : false,
+              "folderName" : "Podcasts"
+            }
+          },
+          "id" : "rockbox",
+          "instructions" : {
+            "coverRefresh" : [
+
+            ],
+            "coversNote" : "On Rockbox, covers show in Now Playing when the theme shows album art.",
+            "libraryScan" : "On the player, new music shows in Files straight away. To see it in Database, choose Settings → General Settings → Database → Update Now (or turn on Auto Update there). The first time, choose Initialize Now instead.",
+            "versionLocation" : "On the player, choose System → Rockbox Info."
+          },
+          "name" : "Rockbox",
+          "reservedItems" : {
+            "appOwnedHiddenNames" : [
+              ".queuesync"
+            ],
+            "reservedAnywhereNames" : [
+
+            ],
+            "reservedNameFragments" : [
+
+            ],
+            "reservedRootNames" : [
+              "Recordings"
+            ]
+          }
+        }
+      ],
+      "id" : "hifiwalker.h2",
+      "identity" : {
+        "fullName" : "HiFi Walker H2 / Surfans F20",
+        "maker" : "HiFi Walker",
+        "shortName" : "H2 / F20",
+        "symbolName" : "ipod"
+      },
+      "origin" : "builtIn",
+      "recognition" : {
+        "cardReaderNote" : "You can also put the card in a card reader. Only take it out while the player is turned off.",
+        "connectSteps" : [
+          "Put a microSD card in your player and turn it on (running Rockbox).",
+          "Connect it to your Mac with its USB cable. Rockbox shows a USB screen.",
+          "Your Mac shows the card as one disk."
+        ],
+        "usbSignatures" : [
+          {
+            "allOf" : [
+              {
+                "usbIDs" : {
+                  "product" : 35,
+                  "vendor" : 50434
+                }
+              },
+              {
+                "usbManufacturer" : {
+                  "_0" : "Rockbox.org"
+                }
+              }
+            ],
+            "anyOf" : [
+
+            ]
+          }
+        ]
+      },
+      "schemaVersion" : 1,
+      "sources" : [
+        {
+          "checked" : "2026-12-02",
+          "kind" : "documented",
+          "summary" : "Rockbox source: Eros Q native config, USB storage, SD disk names, install notes, Rockbox Utility’s player list"
+        },
+        {
+          "checked" : "2026-12-02",
+          "kind" : "documented",
+          "summary" : "HiFi Walker transfer guide and manual: USB Mode, FAT32"
+        },
+        {
+          "checked" : "2026-12-01",
+          "kind" : "documented",
+          "summary" : "Rockbox manual source: database and Automatic Resume"
+        }
+      ],
+      "storage" : {
+        "cardOnlyMusicScope" : "wholeCard",
+        "fileSystems" : [
+          "fat"
+        ],
+        "mountPath" : "/",
+        "nameRules" : {
+          "caseSensitive" : false,
+          "maximumBytes" : 100
+        },
+        "partitionScheme" : "mbr",
+        "partitionTableHiddenOverUSB" : false,
+        "reservedFreeBytes" : 50000000,
+        "stateFolderName" : ".queuesync"
+      }
+    },
+    {
+      "baseFeatures" : {
+        "audiobooks" : {
+          "folderName" : "Audiobooks"
+        },
+        "music" : {
+          "folderName" : "Music",
+          "playableFormats" : [
+            "mp3",
+            "aac"
+          ]
+        }
+      },
+      "connection" : "drive",
+      "firmwares" : [
+        {
+          "extensions" : [
+
+          ],
+          "featureFacts" : {
+            "albumCovers" : {
+              "kind" : "guess",
+              "note" : "not documented"
+            },
+            "audiobooks" : {
+              "kind" : "documented",
+              "note" : "in Audiobooks, with your place"
+            },
+            "music" : {
+              "kind" : "documented",
+              "note" : "Innioasis’s docs: MP3 and M4A; not yet checked on a device"
+            },
+            "photos" : {
+              "kind" : "guess",
+              "note" : "photo viewer; folder unknown"
+            },
+            "playlists" : {
+              "kind" : "guess",
+              "note" : "has Import M3U; folder and format unknown"
+            },
+            "podcasts" : {
+              "kind" : "guess",
+              "note" : "place kept only in Audiobooks"
+            }
+          },
+          "features" : {
+
+          },
+          "id" : "stock",
+          "instructions" : {
+            "coverRefresh" : [
+
+            ],
+            "missingKindReasons" : {
+              "podcasts" : "The Y1 only remembers your place in its Audiobooks folder, and how it shows podcasts there isn’t known yet, so QueueSync doesn’t sync podcasts to it."
+            }
+          },
+          "name" : "Innioasis (stock)",
+          "reservedItems" : {
+            "appOwnedHiddenNames" : [
+              ".queuesync"
+            ],
+            "reservedAnywhereNames" : [
+
+            ],
+            "reservedNameFragments" : [
+
+            ],
+            "reservedRootNames" : [
+              ".rockbox",
+              "Alarms",
+              "Android",
+              "DCIM",
+              "Download",
+              "LOST.DIR",
+              "Movies",
+              "Notifications",
+              "Pictures",
+              "Playlists",
+              "Podcasts",
+              "Recording",
+              "Recordings",
+              "Ringtones",
+              "better-Y"
+            ]
+          }
+        }
+      ],
+      "id" : "innioasis.y1",
+      "identity" : {
+        "fullName" : "Innioasis Y1",
+        "maker" : "Innioasis",
+        "shortName" : "Y1",
+        "symbolName" : "ipod"
+      },
+      "origin" : "builtIn",
+      "recognition" : {
+        "connectSteps" : [
+          "Turn on your Y1 and unlock its screen.",
+          "Connect the Y1 to your Mac with its USB-C cable.",
+          "On the Y1, press the center button to confirm “Turn on USB storage”. Your Mac shows it as a USB drive.",
+          "When you’re done, eject the Y1, then press the center button again to turn USB storage off."
+        ],
+        "usbSignatures" : [
+
+        ]
+      },
+      "schemaVersion" : 1,
+      "sources" : [
+        {
+          "checked" : "2026-12-02",
+          "kind" : "documented",
+          "summary" : "Innioasis Y1 docs: USB storage, music app formats and sorting, Audiobooks folder"
+        },
+        {
+          "checked" : "2026-12-02",
+          "kind" : "userReports",
+          "summary" : "Y1 review: USB drive, not MTP; tracks sorted by file name or title"
+        }
+      ],
+      "storage" : {
+        "cardOnlyMusicScope" : "musicFolder",
+        "fileSystems" : [
+          "fat",
+          "exfat"
+        ],
+        "mountPath" : "/sdcard",
+        "nameRules" : {
+          "caseSensitive" : false,
+          "maximumBytes" : 100
+        },
+        "partitionTableHiddenOverUSB" : false,
+        "reservedFreeBytes" : 200000000,
+        "stateFolderName" : ".queuesync"
+      }
+    },
+    {
+      "baseFeatures" : {
+        "audiobooks" : {
+          "folderName" : "Audiobooks"
+        },
+        "music" : {
+          "folderName" : "Music",
+          "playableFormats" : [
+            "mp3",
+            "aac"
+          ]
+        }
+      },
+      "connection" : "drive",
+      "firmwares" : [
+        {
+          "extensions" : [
+
+          ],
+          "featureFacts" : {
+            "albumCovers" : {
+              "kind" : "documented",
+              "note" : "embedded art only; no cover files"
+            },
+            "audiobooks" : {
+              "kind" : "documented",
+              "note" : "in Audiobooks, with your place and speed"
+            },
+            "music" : {
+              "kind" : "documented",
+              "note" : "same music app as the Y1: MP3 and M4A; not yet checked on a device"
+            },
+            "photos" : {
+              "kind" : "guess",
+              "note" : "not documented"
+            },
+            "playlists" : {
+              "kind" : "guess",
+              "note" : "has Import M3U; matches songs by file name"
+            },
+            "podcasts" : {
+              "kind" : "documented",
+              "note" : "no podcast section; place kept only in Audiobooks"
+            }
+          },
+          "features" : {
+
+          },
+          "id" : "stock",
+          "instructions" : {
+            "coverRefresh" : [
+
+            ],
+            "missingKindReasons" : {
+              "podcasts" : "The Y2 has no podcast section and only remembers your place in its Audiobooks folder, so QueueSync doesn’t sync podcasts to it."
+            }
+          },
+          "name" : "Innioasis (stock)",
+          "reservedItems" : {
+            "appOwnedHiddenNames" : [
+              ".queuesync"
+            ],
+            "reservedAnywhereNames" : [
+
+            ],
+            "reservedNameFragments" : [
+
+            ],
+            "reservedRootNames" : [
+              "Alarms",
+              "Android",
+              "DCIM",
+              "Download",
+              "LOST.DIR",
+              "Movies",
+              "Notifications",
+              "Pictures",
+              "Playlists",
+              "Podcasts",
+              "Recording",
+              "Recordings",
+              "Ringtones",
+              "Themes",
+              "Y2Player"
+            ]
+          }
+        }
+      ],
+      "id" : "innioasis.y2",
+      "identity" : {
+        "fullName" : "Innioasis Y2",
+        "maker" : "Innioasis",
+        "shortName" : "Y2",
+        "symbolName" : "ipod"
+      },
+      "origin" : "builtIn",
+      "recognition" : {
+        "cardReaderNote" : "You can also put the card in a card reader. Only take it out while the player is turned off.",
+        "connectSteps" : [
+          "Put a microSD card in your Y2, then turn it on and unlock its screen.",
+          "Connect the Y2 to your Mac with its USB-C cable. If the Y2 asks to turn on USB storage, confirm it.",
+          "Your Mac may show two drives: the Y2’s built-in memory and the card. QueueSync uses the card.",
+          "When you’re done, eject both drives before you unplug the Y2."
+        ],
+        "usbSignatures" : [
+
+        ]
+      },
+      "schemaVersion" : 1,
+      "sources" : [
+        {
+          "checked" : "2026-12-02",
+          "kind" : "documented",
+          "summary" : "Innioasis Y1 docs (same music app): USB storage, formats, Audiobooks folder"
+        },
+        {
+          "checked" : "2026-12-02",
+          "kind" : "userReports",
+          "summary" : "Community stock-ROM release notes and launcher decompile: Android 4.4, mass storage, /storage/sdcard1, Audiobooks, M3U export, embedded art"
+        },
+        {
+          "checked" : "2026-12-02",
+          "kind" : "userReports",
+          "summary" : "HiFi Oasis review: cards up to 2 TB, audiobooks, M3U"
+        }
+      ],
+      "storage" : {
+        "cardOnlyMusicScope" : "musicFolder",
+        "fileSystems" : [
+          "fat",
+          "exfat"
+        ],
+        "mountPath" : "/storage/sdcard1",
+        "nameRules" : {
+          "caseSensitive" : false,
+          "maximumBytes" : 100
+        },
+        "partitionTableHiddenOverUSB" : false,
+        "reservedFreeBytes" : 200000000,
+        "stateFolderName" : ".queuesync"
+      }
+    },
+    {
+      "baseFeatures" : {
+        "albumCovers" : {
+          "fileName" : "cover.jpg",
+          "folderArtworkNames" : [
+            "cover.jpg",
+            "cover.jpeg",
+            "cover.bmp",
+            "folder.jpg"
+          ],
+          "maximumPixels" : 240
+        },
+        "music" : {
+          "folderName" : "Music",
+          "playableFormats" : [
+            "mp3",
+            "aac",
+            "alac",
+            "wav",
+            "aiff"
+          ]
+        },
+        "playlists" : {
+          "folderName" : "Playlists",
+          "format" : {
+            "fileExtension" : "m3u8",
+            "includesByteOrderMark" : false,
+            "includesExtendedInfo" : true,
+            "isVerifiedOnDevice" : false,
+            "lineEnding" : "\n",
+            "pathStyle" : {
+              "relative" : {
+
+              }
+            }
+          },
+          "loading" : "direct",
+          "maximumCount" : 1000,
+          "maximumNameBytes" : 100
+        }
+      },
+      "connection" : "drive",
+      "firmwares" : [
+        {
+          "extensions" : [
+
+          ],
+          "featureFacts" : {
+            "albumCovers" : {
+              "kind" : "documented",
+              "note" : "Now Playing, when the theme shows it"
+            },
+            "audiobooks" : {
+              "kind" : "documented",
+              "note" : "turn on Automatic Resume"
+            },
+            "music" : {
+              "kind" : "documented",
+              "note" : "Rockbox’s codecs; not yet checked on a device"
+            },
+            "photos" : {
+              "kind" : "documented",
+              "note" : "no photo library"
+            },
+            "playlists" : {
+              "kind" : "documented",
+              "note" : "relative .m3u8 from Rockbox’s source"
+            },
+            "podcasts" : {
+              "kind" : "documented",
+              "note" : "turn on Automatic Resume"
+            }
+          },
+          "features" : {
+            "audiobooks" : {
+              "folderName" : "Audiobooks"
+            },
+            "podcasts" : {
+              "allowsVideo" : false,
+              "folderName" : "Podcasts"
+            }
+          },
+          "id" : "rockbox",
+          "instructions" : {
+            "coverRefresh" : [
+
+            ],
+            "coversNote" : "On Rockbox, covers show in Now Playing when the theme shows album art.",
+            "libraryScan" : "On the player, new music shows in Files straight away. To see it in Database, choose Settings → General Settings → Database → Update Now (or turn on Auto Update there). The first time, choose Initialize Now instead.",
+            "versionLocation" : "On the player, choose System → Rockbox Info."
+          },
+          "name" : "Rockbox",
+          "reservedItems" : {
+            "appOwnedHiddenNames" : [
+              ".queuesync"
+            ],
+            "reservedAnywhereNames" : [
+
+            ],
+            "reservedNameFragments" : [
+
+            ],
+            "reservedRootNames" : [
+              "Recordings"
+            ]
+          }
+        }
+      ],
+      "id" : "rockbox.other",
+      "identity" : {
+        "fullName" : "Other Rockbox player",
+        "maker" : "Rockbox",
+        "shortName" : "Rockbox player",
+        "symbolName" : "music.note"
+      },
+      "origin" : "builtIn",
+      "recognition" : {
+        "cardReaderNote" : "If your player has a memory card, you can also put the card in a card reader. Only take it out while the player is turned off.",
+        "connectSteps" : [
+          "Turn on your player (running Rockbox).",
+          "Connect it to your Mac with its USB cable. Rockbox shows a USB screen.",
+          "Your Mac shows the player’s built-in memory, and its card as a second disk if it has one."
+        ],
+        "isFallback" : true,
+        "usbSignatures" : [
+          {
+            "allOf" : [
+              {
+                "usbManufacturer" : {
+                  "_0" : "Rockbox.org"
+                }
+              }
+            ],
+            "anyOf" : [
+
+            ]
+          }
+        ]
+      },
+      "schemaVersion" : 1,
+      "sources" : [
+        {
+          "checked" : "2026-12-02",
+          "kind" : "documented",
+          "summary" : "Rockbox source: USB stack, storage drivers’ disk names, playlists, album art"
+        },
+        {
+          "checked" : "2026-12-01",
+          "kind" : "documented",
+          "summary" : "Rockbox manual source: database and Automatic Resume"
+        }
+      ],
+      "storage" : {
+        "cardOnlyMusicScope" : "wholeCard",
+        "drives" : [
+          {
+            "id" : "internal",
+            "name" : "Built-in",
+            "role" : "builtIn"
+          },
+          {
+            "id" : "card",
+            "name" : "Card",
+            "recognition" : {
+              "diskModels" : [
+                "SD Card Slot"
+              ]
+            },
+            "role" : "card"
+          }
+        ],
+        "fileSystems" : [
+          "fat"
+        ],
+        "keepsFirmwarePartition" : true,
+        "mountPath" : "/",
+        "nameRules" : {
+          "caseSensitive" : false,
+          "maximumBytes" : 100
+        },
+        "partitionScheme" : "mbr",
+        "partitionTableHiddenOverUSB" : false,
+        "reservedFreeBytes" : 50000000,
+        "stateFolderName" : ".queuesync"
+      }
+    }
+  ],
+  "schemaVersion" : 1
+}
