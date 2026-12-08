@@ -1,0 +1,47 @@
+name: Submit a player
+description: Send in a player you set up in QueueSync, so it can become one of QueueSync's own players.
+title: "Player: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. In QueueSync, open **Settings › Players**, select your player under **Custom Players**, click **Export…**, fill in **Notes**, and save the file. Then attach that `.json` file below (drag it into the box). No pull request needed.
+
+        By submitting, you agree to the rights section of [CONTRIBUTING.md](https://github.com/PaleoLabs/queuesync-players/blob/main/CONTRIBUTING.md): the contribution is your own work, and you dedicate it to the public domain under CC0 1.0.
+  - type: input
+    id: player
+    attributes:
+      label: Player
+      description: Make and model, as printed on it.
+      placeholder: FiiO JM21
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware
+      description: Which firmware and version it runs (the maker's own, Rockbox, or another).
+      placeholder: Stock 1.2.3
+    validations:
+      required: true
+  - type: textarea
+    id: file
+    attributes:
+      label: Exported file
+      description: Drag the `.json` file from QueueSync's **Export…** here, or paste what's in it.
+    validations:
+      required: true
+  - type: textarea
+    id: tested
+    attributes:
+      label: What you tested
+      description: What you synced (music, playlists, covers, audiobooks, podcasts, photos), what worked and what didn't. Mark anything you didn't try as not tested.
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Rights
+      options:
+        - label: This is my own work (or facts I checked myself), and I dedicate it to the public domain under CC0 1.0.
+          required: true

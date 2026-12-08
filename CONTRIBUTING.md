@@ -3,12 +3,21 @@
 Thank you. Reports from people who own a player are how QueueSync learns
 about devices nobody here has.
 
-## What to send
+## The easy way: export from QueueSync
+
+If you set up your player in QueueSync (**Settings › Players › Custom
+Players**), select it and click **Export…**. Write in **Notes** which
+firmware it runs and what you tested, and save the file. Then
+[open a "Submit a player" issue](https://github.com/PaleoLabs/queuesync-players/issues/new?template=submit-a-player.yml)
+and attach the file. No pull request needed.
+
+## Or by pull request
 
 Open a pull request that adds **one file** under `contributions/`, named
 after the player, for example `contributions/fiio-jm21.json` or
 `contributions/fiio-jm21.md`. Either:
 
+- **A file exported from QueueSync** (above), as it is, or
 - **A player definition** in the same shape as an entry in
   `players/v1/catalog.json` (copy the closest player and change it), or
 - **Plain notes**, if JSON isn't your thing: the make and model, how it
