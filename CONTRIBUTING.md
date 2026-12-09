@@ -29,6 +29,11 @@ Either way, say **what you tested and how**: the firmware version, what
 you copied onto it, and what worked and what didn't. Anything you didn't
 try yourself, mark as not tested.
 
+If your player is like one already listed (the same maker's platform or
+chip, such as HiBy's other players on the R1's platform), say which. It
+may then be added on that family's shared base, so it gets the family's
+fixes too. What you found that differs stays with your player alone.
+
 Please don't edit `players/v1/catalog.json`: it's generated, and changes
 there can't be merged.
 
