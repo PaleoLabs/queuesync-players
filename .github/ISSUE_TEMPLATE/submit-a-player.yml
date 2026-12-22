@@ -1,18 +1,18 @@
-name: Submit a player
-description: Send in a player you set up in QueueSync, so it can become one of QueueSync's own players.
+# QueueSync may open this form with fields filled in from a link, by their
+# `id`. Don't rename an `id` or this file: the app and its docs link here.
+name: My player isn't in QueueSync's list
+description: Send in a player you set up yourself, so it can be built in for everyone.
 title: "Player: "
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you. In QueueSync, open **Settings › Players**, select your player under **Custom Players**, click **Export…**, fill in **Notes**, and save the file. Then attach that `.json` file below (drag it into the box). No pull request needed.
-
-        By submitting, you agree to the rights section of [CONTRIBUTING.md](https://github.com/PaleoLabs/queuesync-players/blob/main/CONTRIBUTING.md): the contribution is your own work, and you dedicate it to the public domain under CC0 1.0.
+        In QueueSync, open **Settings › Players**, select your player under **Custom Players** and click **Export…**. Then drag that file into the box below.
   - type: input
     id: player
     attributes:
       label: Player
-      description: Make and model, as printed on it.
+      description: Make and model.
       placeholder: FiiO JM21
     validations:
       required: true
@@ -20,28 +20,38 @@ body:
     id: firmware
     attributes:
       label: Firmware
-      description: Which firmware and version it runs (the maker's own, Rockbox, or another).
-      placeholder: Stock 1.2.3
+      description: The name and version, usually under Settings › About on the player.
+      placeholder: FiiO 1.2.3, or Rockbox 4.0
     validations:
       required: true
   - type: textarea
     id: file
     attributes:
       label: Exported file
-      description: Drag the `.json` file from QueueSync's **Export…** here, or paste what's in it.
+      description: Drag the file here, or paste what's in it. No file? Write what you know, such as the player's music folder, the formats it plays and a link to its manual.
     validations:
       required: true
+  - type: checkboxes
+    id: worked
+    attributes:
+      label: What worked?
+      description: Check only what you tried.
+      options:
+        - label: Music
+        - label: Playlists
+        - label: Album covers
+        - label: Audiobooks
+        - label: Podcasts
+        - label: Photos
   - type: textarea
     id: tested
     attributes:
-      label: What you tested
-      description: What you synced (music, playlists, covers, audiobooks, podcasts, photos), what worked and what didn't. Mark anything you didn't try as not tested.
-    validations:
-      required: true
+      label: Anything else?
+      description: What didn't work, or anything that surprised you. Leave this empty if there's nothing to add.
   - type: checkboxes
     id: rights
     attributes:
       label: Rights
       options:
-        - label: This is my own work (or facts I checked myself), and I dedicate it to the public domain under CC0 1.0.
+        - label: This is my own work, or facts I checked myself, and I dedicate it to the public domain ([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)).
           required: true

@@ -1,0 +1,43 @@
+# QueueSync may open this form with fields filled in from a link, by their
+# `id`. Don't rename an `id` or this file.
+name: My player is in QueueSync's list
+description: Say how it works, good or bad. "Everything works" is very useful.
+title: "Report: "
+body:
+  - type: input
+    id: player
+    attributes:
+      label: Player
+      placeholder: FiiO JM21
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware
+      description: The name and version, usually under Settings › About on the player.
+      placeholder: FiiO 1.2.3, or Rockbox 4.0
+    validations:
+      required: true
+  - type: checkboxes
+    id: worked
+    attributes:
+      label: What worked?
+      description: Check only what you tried.
+      options:
+        - label: Music
+        - label: Playlists
+        - label: Album covers
+        - label: Audiobooks
+        - label: Podcasts
+        - label: Photos
+  - type: textarea
+    id: problems
+    attributes:
+      label: Did anything go wrong, or look odd?
+      description: Leave this empty if it all worked.
+      placeholder: Covers show in the album list, but not on Now Playing.
+  - type: markdown
+    attributes:
+      value: |
+        This will be public. By sending it, you agree to the [small print](https://github.com/PaleoLabs/queuesync-players/blob/main/CONTRIBUTING.md#the-small-print).

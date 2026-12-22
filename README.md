@@ -1,15 +1,23 @@
 # QueueSync player catalog
 
-This repository publishes the list of portable music players that
-QueueSync knows about: how to
-recognise each one, what it supports, and where its firmware comes from.
-QueueSync downloads it about once a day, so new and corrected players
+The list of portable music players that QueueSync, a Mac app, can sync:
+how to recognise each one, what it supports, and where its firmware comes
+from. QueueSync downloads it about once a day, so new and corrected players
 arrive without an app update.
+
+## Own a player? You can help
+
+- **It's in QueueSync's list:**
+  [say how it works](https://github.com/PaleoLabs/queuesync-players/issues/new?template=report-a-player.yml)
+- **It isn't:**
+  [send it in](https://github.com/PaleoLabs/queuesync-players/issues/new?template=submit-a-player.yml)
+
+Both are short forms. [How it works, step by step](CONTRIBUTING.md).
+
+## How it works
 
 **Served at:** `https://queuesync.emediadesigns.com/players/v1/catalog.json`
 (and `catalog.json.sig`), from this repository by GitHub Pages.
-
-## How it works
 
 - `players/v1/catalog.json` is generated from QueueSync's own source and
   published by a script. **Don't edit it, and don't open pull requests
@@ -20,11 +28,6 @@ arrive without an app update.
   with. A failed or missing download changes nothing.
 - `v1` is the format. A format older copies of QueueSync can't read would
   go under `v2/`, and `v1/` would keep being served.
-
-## Adding or correcting a player
-
-Yes please: see [CONTRIBUTING.md](CONTRIBUTING.md). Submissions go in
-`contributions/`, are reviewed, and ship in the next published catalog.
 
 ## License
 

@@ -1,59 +1,81 @@
-# Contributing a player
+# Help QueueSync support your player
 
-Thank you. Reports from people who own a player are how QueueSync learns
-about devices nobody here has.
+Nobody can own every music player. If you have one QueueSync hasn't been
+tested on, you can make it work better for everyone else who owns one. No
+code needed: just your player and a short form.
 
-## The easy way: export from QueueSync
+| Your player | What to do |
+| --- | --- |
+| **Is in QueueSync's list** | **[Say how it works →](https://github.com/PaleoLabs/queuesync-players/issues/new?template=report-a-player.yml)** |
+| **Isn't in the list** | **[Send it in →](https://github.com/PaleoLabs/queuesync-players/issues/new?template=submit-a-player.yml)** |
 
-If you set up your player in QueueSync (**Settings › Players › Custom
-Players**), select it and click **Export…**. Write in **Notes** which
-firmware it runs and what you tested, and save the file. Then
-[open a "Submit a player" issue](https://github.com/PaleoLabs/queuesync-players/issues/new?template=submit-a-player.yml)
-and attach the file. No pull request needed.
+You need a free GitHub account. What you write is public, next to your
+GitHub username.
 
-## Or by pull request
+## Your player is in the list
 
-Open a pull request that adds **one file** under `contributions/`, named
-after the player, for example `contributions/fiio-jm21.json` or
-`contributions/fiio-jm21.md`. Either:
+Sync some music, play it, then
+[say how it went](https://github.com/PaleoLabs/queuesync-players/issues/new?template=report-a-player.yml).
 
-- **A file exported from QueueSync** (above), as it is, or
-- **A player definition** in the same shape as an entry in
-  `players/v1/catalog.json` (copy the closest player and change it), or
-- **Plain notes**, if JSON isn't your thing: the make and model, how it
-  connects (a card, USB storage, or MTP), the folders it reads music and
-  playlists from, the playlist format it accepts, the file formats it
-  plays, and anything that surprised you.
+"Everything works" is one of the most useful things you can send: it's how a
+player goes from "should work" to "tested". If something's off, such as
+missing covers or playlists that don't show up, that's just as useful.
 
-Either way, say **what you tested and how**: the firmware version, what
-you copied onto it, and what worked and what didn't. Anything you didn't
-try yourself, mark as not tested.
+## Your player isn't in the list
 
-If your player is like one already listed (the same maker's platform or
-chip, such as HiBy's other players on the R1's platform), say which. It
-may then be added on that family's shared base, so it gets the family's
-fixes too. What you found that differs stays with your player alone.
+1. **Set it up.** In QueueSync, choose **Player › New Custom Player…** and
+   answer the questions.
+2. **Try it.** Sync a few albums and a playlist, then look for them on the
+   player.
+3. **Export it.** In **QueueSync › Settings › Players**, select it under
+   **Custom Players** and click **Export…**.
+4. **Send it.**
+   [Open the form](https://github.com/PaleoLabs/queuesync-players/issues/new?template=submit-a-player.yml),
+   drag the file in and submit it.
 
-Please don't edit `players/v1/catalog.json`: it's generated, and changes
-there can't be merged.
+It doesn't have to be perfect. If playlists don't work yet, send it anyway
+and say so.
+
+**Stuck, or no file?** Use the same form and write what you know: which
+folder the player reads music from, which file formats it plays, how it loads
+playlists. A link to its manual helps too.
 
 ## What happens next
 
-Submissions are reviewed and checked against what's already known. What's
-accepted goes into QueueSync's catalog with your name credited as a
-source (or anonymously, if you ask), marked as reported by users until it
-can be checked on a device. Your pull request is then merged for the
-record, and the next published catalog includes it.
+Each player is checked against what's already known about it. If something's
+unclear, you'll get a question on your issue. Once it's accepted, it's built
+in for everyone: QueueSync picks up new players by itself, without an app
+update. You're credited by your GitHub username, or not at all if you'd
+rather.
 
-## The rights you give
+## The small print
 
-By submitting, you confirm that the contribution is your own work (or
-facts you checked yourself), that you have the right to give it, and you
-dedicate it to the public domain under
-[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). That lets
-it be used in QueueSync, in this catalog, and anywhere else, now and
-later, without asking you again.
+By sending something in, you confirm that it's your own work, or facts you
+checked yourself, and you dedicate it to the public domain under
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). That lets it
+be used in QueueSync, in this list and anywhere else, without asking you
+again.
 
-Don't include anything you don't have the right to share, such as
-firmware files, manuals copied word for word, or other people's private
-details.
+Please don't send firmware files, copied manual pages (a link is fine) or
+anyone's private details.
+
+<details>
+<summary><b>Prefer a pull request?</b></summary>
+
+Add **one file** to `contributions/`, named after the player, such as
+`contributions/fiio-jm21.json`. It can be:
+
+- a file exported from QueueSync, as it is,
+- a definition in the same shape as an entry in `players/v1/catalog.json`
+  (copy the closest player and change it), or
+- plain notes in a `.md` file: how the player connects, its music and
+  playlist folders, and the playlist and audio formats it reads.
+
+Say which firmware version you used, what worked, what didn't and what you
+didn't try. If your player is built on the same platform as one already
+listed, say which: it can then share that player's fixes.
+
+Please don't edit `players/v1/catalog.json`. It's generated and signed, so
+changes to it can't be merged.
+
+</details>
