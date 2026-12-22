@@ -9,8 +9,13 @@ code needed: just your player and a short form.
 | **Is in QueueSync's list** | **[Say how it works →](https://github.com/PaleoLabs/queuesync-players/issues/new?template=report-a-player.yml)** |
 | **Isn't in the list** | **[Send it in →](https://github.com/PaleoLabs/queuesync-players/issues/new?template=submit-a-player.yml)** |
 
-You need a free GitHub account. What you write is public, next to your
-GitHub username.
+The forms need a free GitHub account, and what you write there is public,
+next to your GitHub username.
+
+**No GitHub account?** Email
+[support@emediadesigns.com](mailto:support@emediadesigns.com) instead. Say
+which player and firmware you have and what worked, and attach the exported
+file if you have one.
 
 ## Your player is in the list
 
@@ -43,10 +48,10 @@ playlists. A link to its manual helps too.
 ## What happens next
 
 Each player is checked against what's already known about it. If something's
-unclear, you'll get a question on your issue. Once it's accepted, it's built
-in for everyone: QueueSync picks up new players by itself, without an app
-update. You're credited by your GitHub username, or not at all if you'd
-rather.
+unclear, you'll get a question on your issue or by email. Once it's accepted,
+it's built in for everyone: QueueSync picks up new players by itself, without
+an app update. You're credited by your GitHub username, or not at all if
+you'd rather. If you emailed, you're only credited if you ask.
 
 ## The small print
 
