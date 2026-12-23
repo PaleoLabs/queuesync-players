@@ -48,10 +48,7 @@ body:
     attributes:
       label: Anything else?
       description: What didn't work, or anything that surprised you. Leave this empty if there's nothing to add.
-  - type: checkboxes
-    id: rights
+  - type: markdown
     attributes:
-      label: Rights
-      options:
-        - label: This is my own work, or facts I checked myself, and I dedicate it to the public domain ([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)).
-          required: true
+      value: |
+        This will be public. By sending it, you agree to the [small print](https://github.com/PaleoLabs/queuesync-players/blob/main/CONTRIBUTING.md#the-small-print).

@@ -6,7 +6,7 @@ code needed: just your player and a short form.
 
 | Your player | What to do |
 | --- | --- |
-| **Is in QueueSync's list** | **[Say how it works →](https://github.com/PaleoLabs/queuesync-players/issues/new?template=report-a-player.yml)** |
+| **Is in QueueSync's list** | **[Send a player report →](https://github.com/PaleoLabs/queuesync-players/issues/new?template=report-a-player.yml)** |
 | **Isn't in the list** | **[Send it in →](https://github.com/PaleoLabs/queuesync-players/issues/new?template=submit-a-player.yml)** |
 
 The forms need a free GitHub account, and what you write there is public,
@@ -55,11 +55,9 @@ you'd rather. If you emailed, you're only credited if you ask.
 
 ## The small print
 
-By sending something in, you confirm that it's your own work, or facts you
-checked yourself, and you dedicate it to the public domain under
-[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). That lets it
-be used in QueueSync, in this list and anywhere else, without asking you
-again.
+Please send only what you checked yourself. What you send about a player may
+be added to QueueSync and to this list, both free and open source under the
+[GNU General Public License v3.0](LICENSE).
 
 Please don't send firmware files, copied manual pages (a link is fine) or
 anyone's private details.

@@ -8,7 +8,7 @@ arrive without an app update.
 ## Own a player? You can help
 
 - **It's in QueueSync's list:**
-  [say how it works](https://github.com/PaleoLabs/queuesync-players/issues/new?template=report-a-player.yml)
+  [send a player report](https://github.com/PaleoLabs/queuesync-players/issues/new?template=report-a-player.yml)
 - **It isn't:**
   [send it in](https://github.com/PaleoLabs/queuesync-players/issues/new?template=submit-a-player.yml)
 
@@ -31,6 +31,7 @@ Both are short forms. [How it works, step by step](CONTRIBUTING.md).
 
 ## License
 
-The compiled catalog is © PaleoLabs, all rights reserved (see
-[LICENSE](LICENSE)). Contributions are dedicated to the public domain
-(CC0 1.0).
+Copyright © 2026 PaleoLabs and QueueSync contributors.
+
+The player catalog is free and open source, like QueueSync itself, under the
+[GNU General Public License v3.0](LICENSE).

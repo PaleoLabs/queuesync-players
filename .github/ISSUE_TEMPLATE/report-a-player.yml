@@ -1,7 +1,7 @@
 # QueueSync may open this form with fields filled in from a link, by their
 # `id`. Don't rename an `id` or this file.
 name: My player is in QueueSync's list
-description: Say how it works, good or bad. "Everything works" is very useful.
+description: Send a player report, good or bad. "Everything works" is very useful.
 title: "Report: "
 body:
   - type: input
